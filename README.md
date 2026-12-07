@@ -95,7 +95,7 @@ The `prettier/prettier` rule formats with the Prettier version your project inst
 
 ### Blank lines
 
-Prettier keeps blank lines but never adds them. The config uses `@stylistic/padding-line-between-statements` to require a blank line before a `return`, before and after `if` statements, and before and after a multi-line block, expression or declaration. Consecutive single-line `if` statements can stay together, but two multi-line `if` blocks get a blank line between them. Run `eslint --fix` to add them.
+Prettier keeps blank lines but never adds them. The config uses `@stylistic/padding-line-between-statements` to require a blank line before a `return`, before and after `if` statements, and before and after a multi-line block, expression or declaration. Consecutive single-line `if` statements can stay together, but two multi-line `if` blocks get a blank line between them. Grouped `case` labels stay together, and the rule never requires a blank line before a `case` or `default` label. Run `eslint --fix` to add them.
 
 ### Import resolution
 

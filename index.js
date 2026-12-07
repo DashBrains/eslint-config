@@ -131,6 +131,10 @@ module.exports = [
           ],
           next: '*',
         },
+        // A case clause with a block body counts as block-like, so the entries
+        // above would split grouped labels such as `case 'a':` and
+        // `case 'b': {`, and no-fallthrough then reports the empty case.
+        { blankLine: 'any', prev: 'case', next: ['case', 'default'] },
       ],
     },
     settings: {
