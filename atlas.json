@@ -1,0 +1,7 @@
+{
+  "schema": 2,
+  "packs": {
+    "core": "1.2.0",
+    "git-hygiene": "1.0.0"
+  }
+}
